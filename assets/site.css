@@ -242,17 +242,23 @@ h1 {
   letter-spacing: -0.056em;
   font-weight: 650;
 }
+.hero h1 {
+  line-height: 1.19;
+}
 h1 span {
   display: inline-block;
   color: var(--red);
   position: relative;
 }
-h1 span svg {
+h1 span::after {
+  content: "";
+  background: currentColor;
+  -webkit-mask: url(underline.svg) center / 100% 100% no-repeat;
+  mask: url(underline.svg) center / 100% 100% no-repeat;
   position: absolute;
-  bottom: -0.16em;
+  bottom: -0.15em;
   width: 111%;
-  max-width: none;
-  height: 0.2em;
+  height: 0.145em;
   left: -4%;
 }
 .lead {
@@ -260,6 +266,7 @@ h1 span svg {
   max-width: 370px;
 }
 .lead p {
+  text-wrap: balance;
   font-size: clamp(17px, 1.37vw, 22px);
   line-height: 1.45;
   letter-spacing: -0.026em;

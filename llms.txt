@@ -1,6 +1,6 @@
 # Neuvents
 
-> Neuvents is a small team organising software conferences and meetups in Sofia, Bulgaria since 2016.
+> Neuvents is a small team organising software events in Sofia, Bulgaria since 2016.
 
 ## Events
 
