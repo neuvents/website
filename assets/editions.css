@@ -1,0 +1,237 @@
+.editions {
+  border-top: 1px solid var(--rule);
+}
+
+.editions-header,
+.edition-years,
+.edition-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+}
+
+.editions-header {
+  gap: clamp(24px, 4vw, 72px);
+  margin-bottom: clamp(24px, 3vw, 56px);
+}
+
+.editions-header h2 {
+  margin: 0 auto 0 0;
+}
+
+.edition-years {
+  gap: clamp(12px, 2vw, 40px);
+}
+
+.edition-years a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+  font-size: clamp(17px, 1.5vw, 24px);
+  font-weight: 550;
+  letter-spacing: -0.035em;
+}
+
+.edition-years a[aria-current] {
+  color: var(--ink);
+  border-color: var(--red);
+}
+
+.edition-years a:hover {
+  color: var(--accent);
+}
+
+.edition-controls {
+  gap: 10px;
+}
+
+.edition-controls button {
+  display: grid;
+  place-items: center;
+  width: clamp(44px, 3.8vw, 60px);
+  aspect-ratio: 1;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  font-size: 19px;
+  transition: background 160ms, color 160ms;
+}
+
+.edition-controls button:first-child .arrow {
+  rotate: -135deg;
+}
+
+.edition-controls button:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.edition-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+
+.edition-track {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+
+.editions[data-ready] .edition-track {
+  scrollbar-width: none;
+}
+
+.edition-track article {
+  display: grid;
+  grid-template-columns: 56% 1fr;
+  gap: 6%;
+  align-items: center;
+  scroll-snap-align: start;
+  scroll-margin-top: 120px;
+}
+
+.edition-track figure > img,
+.keynotes,
+.cancelled {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.edition-track figcaption {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.keynotes {
+  display: flex;
+  gap: 4px;
+}
+
+.keynotes img,
+.cancelled img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  object-fit: cover;
+}
+
+.cancelled {
+  position: relative;
+  background: var(--ink);
+}
+
+.cancelled img {
+  filter: grayscale(1);
+  opacity: 0.65;
+}
+
+.cancelled span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-9deg);
+  background: var(--red);
+  padding: 0.16em 0.4em;
+  color: var(--ink);
+  text-transform: uppercase;
+  font-size: clamp(28px, 4.5vw, 84px);
+  font-weight: 800;
+}
+
+.edition-track .label {
+  margin-bottom: 20px;
+}
+
+.edition-track .label::before {
+  content: "";
+  display: inline-block;
+  margin-right: 10px;
+  width: 10px;
+  height: 10px;
+  background: var(--red);
+  border-radius: 50%;
+}
+
+.edition-track h3 {
+  text-wrap: balance;
+}
+
+.edition-track p {
+  margin: 22px 0 28px;
+  font-size: clamp(17px, 1.4vw, 22px);
+}
+
+.edition-track .links {
+  gap: 8px 24px;
+  padding: 4px;
+  margin: -4px 0 0 -4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .edition-track {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (max-width: 1000px) {
+  .editions-header {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .edition-years {
+    order: 1;
+    flex-basis: 100%;
+    justify-content: space-between;
+    gap: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .edition-track article {
+    grid-template-columns: 49% 1fr;
+    gap: 4%;
+    scroll-margin-top: 160px;
+  }
+
+  .edition-track p {
+    margin: 16px 0;
+  }
+}
+
+@media (max-width: 740px) {
+  .editions-header h2 {
+    font-size: clamp(28px, 8.5vw, 40px);
+  }
+
+  .edition-years a {
+    font-size: clamp(15px, 4.2vw, 19px);
+  }
+
+  .edition-track article {
+    grid-template-columns: 100%;
+    align-content: start;
+    gap: 24px;
+  }
+
+  .edition-track figcaption {
+    font-size: 13px;
+  }
+
+  .edition-track .label {
+    margin-bottom: 12px;
+  }
+}

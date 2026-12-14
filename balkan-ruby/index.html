@@ -20,6 +20,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/editions.css" />
+    <script defer src="/assets/editions.js"></script>
     <script defer src="/assets/nav.js"></script>
   </head>
 
@@ -46,6 +48,7 @@
           <p>We invite Ruby developers from across the Balkans and beyond to Sofia. At our 2026 edition, we debated Rails, databases and AI among the crystals at the Earth and Man National Museum.</p>
           <div class="actions">
             <a class="button" href="https://balkanruby.com/">Visit Balkan Ruby<span aria-hidden="true" class="arrow"></span></a>
+            <a class="line" href="#editions">Past editions<span aria-hidden="true" class="arrow down"></span></a>
           </div>
         </div>
         <img src="/images/events/museum.webp" alt="Conference attendees listening to a talk at the Earth and Man National Museum" loading="eager" />
@@ -73,6 +76,131 @@
         </div>
       </dl>
 
+      <section class="chapter editions" id="editions" aria-labelledby="editions-title">
+        <div class="wrap">
+          <div class="editions-header">
+            <h2 id="editions-title">Past editions</h2>
+            <div class="edition-years" role="group" aria-label="Choose a year">
+              <a href="#edition-2026">2026</a>
+              <a href="#edition-2025">2025</a>
+              <a href="#edition-2024" aria-label="2024, the return">2024</a>
+              <a href="#edition-2020" aria-label="2020, cancelled"><s>2020</s></a>
+              <a href="#edition-2019">2019</a>
+              <a href="#edition-2018">2018</a>
+            </div>
+            <div class="edition-controls" hidden>
+              <button type="button" aria-label="Previous edition"><span class="arrow" aria-hidden="true"></span></button>
+              <button type="button" aria-label="Next edition"><span class="arrow right" aria-hidden="true"></span></button>
+            </div>
+          </div>
+
+          <div class="edition-status" role="status"></div>
+          <div class="edition-track">
+            <article id="edition-2026" aria-labelledby="title-2026">
+              <figure>
+                <img src="/images/events/balkan-ruby/2026.webp" width="1440" height="960" loading="lazy" alt="The organisers opening Balkan Ruby in front of the Hot Takes logo" />
+                <figcaption>Earth and Man National Museum · Photo by Nikola Nenkov</figcaption>
+              </figure>
+              <div>
+                <span class="label">15–16 May 2026</span>
+                <h3 id="title-2026">Hot takes among the gems</h3>
+                <p>Are gems overrated? We took that question to a museum full of them. Between talks on Ruby and Rails, we sent everyone on a treasure hunt.</p>
+                <div class="links">
+                  <a class="external" href="https://balkanruby.com/">2026 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://photos.app.goo.gl/QMGdwHJvwPRQiRVN9">Photo album<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2025" aria-labelledby="title-2025">
+              <figure>
+                <img src="/images/events/balkan-ruby/2025.webp" width="1440" height="960" loading="lazy" alt="Bozhidar Batsov and Julia López singing together on stage" />
+                <figcaption>WTC Interpred · Photo by Nikola Nenkov</figcaption>
+              </figure>
+              <div>
+                <span class="label">25–26 April 2025</span>
+                <h3 id="title-2025">The long term</h3>
+                <p>How do you keep a Rails app running for 20 years? Julia López shared what she’d learnt at Harvest, then joined Bozhidar Batsov for the grand finale. Yes, that’s karaoke.</p>
+                <div class="links">
+                  <a class="external" href="https://2025.balkanruby.com/">2025 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://photos.app.goo.gl/K4WzwdMs3Xt7dJDKA">Photo album<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2024" aria-labelledby="title-2024">
+              <figure>
+                <img src="/images/events/balkan-ruby/2024.webp" width="1440" height="960" loading="lazy" alt="Balkan Ruby attendees catching up around a table at Puzl CowOrKing" />
+                <figcaption>Puzl CowOrKing · Photo by Monika Mladenova for Puzl</figcaption>
+              </figure>
+              <div>
+                <span class="label">26–27 April 2024 · The comeback</span>
+                <h3 id="title-2024">Back to business</h3>
+                <p>We were back after five years! We took over two offices at Puzl to talk about making a living with Ruby, from running a solo business to keeping a consultancy going for 20 years.</p>
+                <div class="links">
+                  <a class="external" href="https://2024.balkanruby.com/">2024 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://photos.app.goo.gl/kvQtzSvo52rDXFKh8">Photo album<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2020" aria-labelledby="title-2020">
+              <figure>
+                <div class="cancelled">
+                  <img src="/images/events/sofia.webp" width="1200" height="856" loading="lazy" alt="Ivan Vazov National Theatre in Sofia" />
+                  <span aria-hidden="true">Cancelled</span>
+                </div>
+                <figcaption>Sofia, 2020 announcement · Photo by Adam Hinett</figcaption>
+              </figure>
+              <div>
+                <span class="label">Planned for 15–16 May 2020</span>
+                <h3 id="title-2020">The year we had to cancel</h3>
+                <p>On 9 March, we cancelled Balkan Ruby 2020 because of the COVID-19 pandemic. Both venues had closed and travel restrictions were keeping people away. We hoped to be back in 2021. We made it back in 2024.</p>
+                <div class="links">
+                  <a class="external" href="https://2020.balkanruby.com/blogs/22">Cancellation notice<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://2020.balkanruby.com/">Planned lineup<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2019" aria-labelledby="title-2019">
+              <figure>
+                <div class="keynotes">
+                  <img src="/images/events/balkan-ruby/2019-eileen.webp" width="490" height="370" loading="lazy" alt="Eileen Uchitelle giving the opening keynote" />
+                  <img src="/images/events/balkan-ruby/2019-aaron.webp" width="490" height="370" loading="lazy" alt="Aaron Patterson giving the closing keynote" />
+                </div>
+                <figcaption>National Palace of Culture, Hall 6 · Neuvents archive</figcaption>
+              </figure>
+              <div>
+                <span class="label">17–18 May 2019</span>
+                <h3 id="title-2019">Ruby at the Palace</h3>
+                <p>Eileen Uchitelle opened our second edition with the story of Rails at GitHub. We spent two days in Hall 6 before Aaron Patterson took us inside Ruby’s garbage collector.</p>
+                <div class="links">
+                  <a class="external" href="https://2019.balkanruby.com/">2019 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://2019.balkanruby.com/talks/60">Opening keynote<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2018" aria-labelledby="title-2018">
+              <figure>
+                <img src="/images/events/balkan-ruby/2018.webp" width="1440" height="1080" loading="lazy" alt="Attendees gathering for coffee in the sunlit hall at Generator Sofia" />
+                <figcaption>Generator Sofia · Neuvents archive</figcaption>
+              </figure>
+              <div>
+                <span class="label">25–26 May 2018</span>
+                <h3 id="title-2018">The first Balkan Ruby</h3>
+                <p>After hosting EuRuKo in 2016, we wanted a Ruby conference the Balkans could call home. We filled a former factory in Sofia and saved a few free tickets for the community.</p>
+                <div class="links">
+                  <a class="external" href="https://2018.balkanruby.com/">2018 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://2018.balkanruby.com/blogs/14">How it started<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="chapter dark">
         <div class="wrap">
           <h2>Selected talks</h2>
@@ -91,19 +219,6 @@
             </a>
           </div>
           <a class="line" href="https://www.youtube.com/@balkanruby6171/videos">Watch more talks<span aria-hidden="true" class="arrow"></span></a>
-        </div>
-      </section>
-
-      <section class="chapter">
-        <div class="wrap">
-          <h2>Past editions</h2>
-          <div class="links">
-            <a class="external" href="https://balkanruby.com/">2026<span aria-hidden="true" class="arrow"></span></a>
-            <a class="external" href="https://2025.balkanruby.com/">2025<span aria-hidden="true" class="arrow"></span></a>
-            <a class="external" href="https://2024.balkanruby.com/">2024<span aria-hidden="true" class="arrow"></span></a>
-            <a class="external" href="https://2019.balkanruby.com/">2019<span aria-hidden="true" class="arrow"></span></a>
-            <a class="external" href="https://2018.balkanruby.com/">2018<span aria-hidden="true" class="arrow"></span></a>
-          </div>
         </div>
       </section>
 
