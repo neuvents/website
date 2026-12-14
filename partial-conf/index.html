@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>partial :: Conf — Neuvents</title>
-    <meta name="description" content="In 2017 and 2018, we brought functional programmers together in Sofia to compare notes on building for the web. Topics ranged from the Erlang virtual machine to writing F# in production." />
+    <meta name="description" content="We ran partial :: Conf twice in Sofia, in 2017 and 2018. Over three days of talks, we explored how people build for the web with Clojure, Elixir, F# and friends." />
     <meta name="page-type" content="service" />
     <meta name="site-kind" content="other" />
     <meta name="theme-color" content="#faf9f5" />
@@ -14,12 +14,14 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="partial :: Conf — Neuvents" />
-    <meta property="og:description" content="In 2017 and 2018, we brought functional programmers together in Sofia to compare notes on building for the web. Topics ranged from the Erlang virtual machine to writing F# in production." />
+    <meta property="og:description" content="We ran partial :: Conf twice in Sofia, in 2017 and 2018. Over three days of talks, we explored how people build for the web with Clojure, Elixir, F# and friends." />
     <meta property="og:url" content="https://neuvents.com/partial-conf/" />
     <meta property="og:image" content="https://neuvents.com/images/events/partial.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/editions.css" />
+    <script defer src="/assets/editions.js"></script>
     <script defer src="/assets/nav.js"></script>
   </head>
 
@@ -41,11 +43,12 @@
     <main id="main">
       <section class="feature wrap" data-enter>
         <div>
-          <div class="label">Conference · 2017 and 2018</div>
+          <div class="label">Conference · 2017–2018</div>
           <h1>partial :: Conf</h1>
-          <p>In 2017 and 2018, we brought functional programmers together in Sofia to compare notes on building for the web. Topics ranged from the Erlang virtual machine to writing F# in production.</p>
+          <p>We ran partial :: Conf twice in Sofia, in 2017 and 2018. Over three days of talks, we explored how people build for the web with Clojure, Elixir, F# and friends.</p>
           <div class="actions">
-            <a class="button" href="https://partialconf.com/">See the 2018 programme<span aria-hidden="true" class="arrow"></span></a>
+            <a class="button" href="#editions">Past editions<span aria-hidden="true" class="arrow down"></span></a>
+            <a class="line" href="#talks">Watch the talks<span aria-hidden="true" class="arrow down"></span></a>
           </div>
         </div>
         <img src="/images/events/partial.webp" alt="Speaker and audience in front of a mural at partial :: Conf" loading="eager" />
@@ -69,7 +72,58 @@
         </div>
       </dl>
 
-      <section class="chapter dark">
+      <section class="chapter editions" id="editions" aria-labelledby="editions-title">
+        <div class="wrap">
+          <div class="editions-header">
+            <h2 id="editions-title">Past editions</h2>
+            <div class="edition-years" role="group" aria-label="Choose a year">
+              <a href="#edition-2018">2018</a>
+              <a href="#edition-2017">2017</a>
+            </div>
+            <div class="edition-controls" hidden>
+              <button type="button" aria-label="Previous edition"><span class="arrow" aria-hidden="true"></span></button>
+              <button type="button" aria-label="Next edition"><span class="arrow right" aria-hidden="true"></span></button>
+            </div>
+          </div>
+
+          <div class="edition-status" role="status"></div>
+          <div class="edition-track">
+            <article id="edition-2018" aria-labelledby="title-2018">
+              <figure>
+                <img src="/images/events/partial-conf/2018.webp" width="1440" height="1080" loading="lazy" alt="A speaker in front of the mural in Hall 7 at partial :: Conf" />
+                <figcaption>National Palace of Culture, Hall 7 · Neuvents archive</figcaption>
+              </figure>
+              <div>
+                <span class="label">30 November 2018 · Final edition</span>
+                <h3 id="title-2018">One last day at the Palace</h3>
+                <p>We opened with a talk on building a compiler and closed with “React is a LIE!” In between, we heard what four years of F# in production taught Peter Kostov and how to build a smart car with Elixir and Nerves.</p>
+                <div class="links">
+                  <a class="external" href="https://partialconf.com/">2018 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://partialconf.com/lineup">Lineup<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article id="edition-2017" aria-labelledby="title-2017">
+              <figure>
+                <img src="/images/events/partial-conf/2017.webp" width="1440" height="810" loading="lazy" alt="Anjana Vakil presenting Immutable Data Structures for Functional JS at partial :: Conf" />
+                <figcaption>Hilton Sofia · From Anjana Vakil’s talk</figcaption>
+              </figure>
+              <div>
+                <span class="label">22–23 September 2017</span>
+                <h3 id="title-2017">From Clojure to Mixtape 5</h3>
+                <p>Our first partial :: Conf at Hilton Sofia sold out. Bozhidar Batsov opened with the bad parts of Clojure. On Saturday, you could build a programming language from scratch, then dance at Mixtape 5.</p>
+                <div class="links">
+                  <a class="external" href="https://2017.partialconf.com/">2017 programme<span aria-hidden="true" class="arrow"></span></a>
+                  <a class="external" href="https://www.youtube.com/playlist?list=PLSBN3H4lrY2UPJZwda46HdmY7sAJMZIxY">Watch the talks<span aria-hidden="true" class="arrow"></span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter dark" id="talks">
         <div class="wrap">
           <h2>Selected talks</h2>
           <div class="videos">

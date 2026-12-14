@@ -181,6 +181,28 @@
   margin: -4px 0 0 -4px;
 }
 
+/* Banitsa has a decade of meetups, including widescreen recordings and posters. */
+.meetup-years .edition-track figure > img,
+.meetup-years .keynotes {
+  aspect-ratio: 16 / 9;
+}
+
+.meetup-years .edition-track img.poster,
+.story img.poster {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+@media (min-width: 1001px) {
+  .meetup-years .editions-header {
+    gap: 2vw;
+  }
+
+  .meetup-years .edition-years {
+    gap: clamp(6px, 2vw - 14px, 22px);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .edition-track {
     scroll-behavior: smooth;
@@ -199,6 +221,11 @@
     justify-content: space-between;
     gap: 0;
     border-bottom: 1px solid var(--rule);
+  }
+
+  .edition-years:has(a:nth-child(2):last-child) {
+    justify-content: flex-start;
+    gap: 24px;
   }
 
   .edition-track article {
@@ -233,5 +260,21 @@
 
   .edition-track .label {
     margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 550px) {
+  .meetup-years h2 {
+    font-size: min(8vw, 40px);
+  }
+
+  .meetup-years .edition-years {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-items: center;
+  }
+
+  .meetup-years .edition-track article {
+    scroll-margin-top: 204px;
   }
 }

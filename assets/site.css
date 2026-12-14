@@ -364,6 +364,26 @@ h1 span::after {
 .role:hover .arrow {
   color: var(--accent);
 }
+/* Ticket cutouts sit on the frame so linked photos can zoom inside it. */
+.feature > img,
+.story img,
+.roles img,
+.pair img,
+.event .thumb,
+.edition-track figure > img,
+.edition-track .keynotes,
+.edition-track .cancelled {
+  --punch: clamp(11px, 1.18vw, 21px);
+  border-radius: clamp(10px, 1.1vw, 20px);
+  overflow: hidden;
+  mask:
+    radial-gradient(circle at 0 78%, transparent calc(var(--punch) - 0.6px), #000 calc(var(--punch) + 0.5px)) left / 51% 100% no-repeat,
+    radial-gradient(circle at 100% 78%, transparent calc(var(--punch) - 0.6px), #000 calc(var(--punch) + 0.5px)) right / 51% 100% no-repeat;
+}
+.event .thumb {
+  --punch: clamp(6px, 0.55vw, 9px);
+  border-radius: 8px;
+}
 .thumb {
   overflow: hidden;
   aspect-ratio: 2;
@@ -1135,10 +1155,15 @@ h1 span::after {
   font-size: clamp(18px, 1.5vw, 23px);
   margin-bottom: 32px;
 }
+.story p a {
+  white-space: nowrap;
+}
+.story p a,
 .history a {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.story p a:hover,
 .history a:hover {
   color: var(--accent);
 }
